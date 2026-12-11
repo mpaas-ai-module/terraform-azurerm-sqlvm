@@ -82,7 +82,7 @@ resource "azurerm_mssql_virtual_machine" "mssql_virtual_machine" {
     storage_workload_type = var.storage_workload_type
     data_settings {
       default_file_path = var.default_file_path
-      luns              = [0]
+      luns              = var.oslun
     }
 
   }

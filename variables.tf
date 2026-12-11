@@ -254,3 +254,9 @@ variable "key_vault_id" {
     Leave null to look the vault up by keyvault_name instead.
   EOT
 }
+
+variable "oslun" {
+  type = string
+  default = "10"
+
+}
